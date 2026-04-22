@@ -1,0 +1,9 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Analysis output folder
+analysis_output/
+
+# OS files
+.DS_Store
+Thumbs.db
